@@ -6,7 +6,7 @@
 * En sortie, lister les règles d'association généré:
     * dans l'UI, ET
     * dans un fichier .txt de sortie
-* Pour chaque règles, préciser, son support, sa confiance, son lift.
+* Pour chaque règles, préciser son support, sa confiance, son lift.
 
 ## Précision supplémentaires : 
 * Fichier de sortie peut être
