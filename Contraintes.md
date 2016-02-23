@@ -1,5 +1,3 @@
-# Projet de Fouille de Données : Implémentation de Close
-
 ## Contraintes liées au projet:
 * l'utilisateur peut fixer support (entre 0,0 et 1.0)
 * l'utilisateur peut charger un fichier (format .txt)
@@ -24,3 +22,16 @@
 * fichiers de test
     * Maximum de 10 000 lignes
     * Maximum 200 items distincts
+
+### Application
+* Langage : Java
+* UI (JavaFX ?)
+* Implémentation de l'algorithme Close
+
+### Implicite
+* Utilisateur doit pouvoir exécuter l'algorithme Close
+    * Seulement s'il a chargé un fichier .txt, valide
+    * Renseigné un support
+    * Appuyer sur le bouton "Executer Close"
+* L'appuie sur le bouton "Enregistrer Sous", permet d'enregistrer les derniers résultats dans un fichier .txt
+* Les résultats sur UI ne sont pas modifiables par l'utilisateur
