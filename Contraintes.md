@@ -14,6 +14,7 @@
     * Permettre à l'utilisateur de choisir où l'enregistrer
 
 ### Rendu
+* Date de rendu : 30 mars 2016
 * Compte-Rendu 
     * format : pdf
     * 10 pages minimum
@@ -35,3 +36,4 @@
     * Appuyer sur le bouton "Executer Close"
 * L'appuie sur le bouton "Enregistrer Sous", permet d'enregistrer les derniers résultats dans un fichier .txt
 * Les résultats sur UI ne sont pas modifiables par l'utilisateur
+* Théoriquement, les items (dans les fichiers de test) seront trié dans l'ordre alphabétique, MAIS, il faut s'en assurer (afin de ne rien oublié dans l'exécution de l'agorithme)
